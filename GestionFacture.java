@@ -1,4 +1,4 @@
-public class Arguments {
+public class GestionFacture {
 	public static void main(String[] args) {
 		String nomProduit = args[0];
 		int Quantite = Integer.parseInt(args[2]);
