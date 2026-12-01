@@ -15,18 +15,22 @@ public class GestionFacture {
 	    	System.out.println("Le produit acheté est un " + nomProduit);	
 			System.out.println("Il coûte " + Prix + " à l unité");
 			System.out.println("Le client en a pris " + Quantite);
+			System.out.println("Le client est " + TypeClient);
 			System.out.println("Le total est de " + PrixTotal);
-		    if(Prix<25000){
+		    if(PrixTotal<25000){
 		    	System.out.println("Pas de remise");
-			}else if(Prix>=25000 && Prix<50000){
+			}else if(PrixTotal>=25000 && PrixTotal<50000){
 			    System.out.println("Vous avez droit à une remise de 5%");
 			    Remisecommerciale = PrixTotal*0.05;
-			}else if(Prix>=50000 && Prix<100000){
+				System.out.println("Le nouveau prix est de " + Remisecommerciale);
+			}else if(PrixTotal>=50000 && PrixTotal<100000){
 				System.out.println("Vous avez droit à une remise de 10%");
 				  Remisecommerciale = PrixTotal*0.10;
-			}else if(Prix>=100000){
+				  System.out.println("Le nouveau prix est de " + Remisecommerciale);
+			}else if(PrixTotal>=100000){
 				System.out.println("Vous avez droit à une remise de 15%");
 				  Remisecommerciale = PrixTotal*0.15;
+				  System.out.println("Le nouveau prix est de " + Remisecommerciale);
 			}
 			switch(TypeClient){
 				case "Standard","standard":
@@ -38,6 +42,7 @@ public class GestionFacture {
 				case "Fidèle","fidèle":
 				System.out.println("Vous avez droit à une remise supplémentaire de 5%");
 				  Remisesupp = PrixTotal*0.05;
+				 System.out.println("Le nouveau prix est de " + Remisesupp);
 				  RemiseTotal = Remisesupp + Remisecommerciale;
 				  MontantFinal = PrixTotal - RemiseTotal;
 				 System.out.println("Votre montant final est de : " + MontantFinal);
@@ -45,6 +50,7 @@ public class GestionFacture {
 				case "Premium","premium":
 				System.out.println("Vous avez droit à une remise supplémentaire de 10%");
 				 Remisesupp = PrixTotal*0.10;
+				 	 System.out.println("Le nouveau prix est de " + Remisesupp);
 				 RemiseTotal = Remisesupp + Remisecommerciale;
 				  MontantFinal = PrixTotal - RemiseTotal;
 				   System.out.println("Votre montant final est de : " + MontantFinal);
