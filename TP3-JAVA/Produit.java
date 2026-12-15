@@ -19,4 +19,5 @@ public class Produit{
 	public double calculerMontant(double prixUnitaire, int quantite){
 		return prixUnitaire*quantite;
 	}
+
 }
